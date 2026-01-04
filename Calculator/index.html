@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <meta charset="utf-8">
+  <title></title>
+  <meta name="author" content="">
+  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="style.css" rel="stylesheet">
+
+</head>
+
+
+
+
+
+<body>
+
+  <h1> 
+    Your Friendly Neighbourhood Calculator
+  </h1>
+
+
+
+<div class="results">
+    <input class="answer" id="display" readonly placeholder="0">
+
+</div>
+
+
+
+<div class="buttons">
+
+
+  <button class="sign">(</button>
+  <button class="sign">)</button>
+  <button class="sign">%</button>
+  <button class="sign" data-action="clear">A/C</button>
+  <button class="number" data-value="7">7</button>
+  <button class="number" data-value="8">8</button>
+  <button class="number" data-value="9">9</button>
+  <button class="sign" data-action="operator" data-operator="/">/</button>
+  <button class="number" data-value="4">4</button>
+  <button class="number" data-value="5">5</button>
+  <button class="number" data-value="6">6</button>
+  <button class="sign" data-action="operator" data-operator="*">x</button>
+  <button class="number" data-value="1">1</button>
+  <button class="number" data-value="2">2</button>
+  <button class="number" data-value="3">3</button>
+  <button class="sign" data-action="operator" data-operator="-">-</button>
+  <button class="number" data-value="0">0</button>
+  <button class="sign" data-action="decimal">.</button>
+  <button class="result" data-action="equals">=</button>
+  <button class="sign" data-action="operator" data-operator="+">+</button>
+
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
